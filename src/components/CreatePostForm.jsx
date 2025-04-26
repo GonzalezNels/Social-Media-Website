@@ -54,7 +54,27 @@ function CreatePostForm({ onPostCreated }) {
         onChange={(e) => setImageUrl(e.target.value)}
         style={{ display: 'block', marginBottom: '10px', width: '300px' }}
       />
-      <button type="submit">Create Post</button>
+      <button
+  type="submit"
+  style={{
+    width: '100%',
+    padding: '12px',
+    backgroundColor: '#00c853',  // bright green!
+    color: 'white',
+    fontWeight: 'bold',
+    fontSize: '16px',
+    border: 'none',
+    borderRadius: '8px',
+    cursor: 'pointer',
+    marginTop: '10px',
+    transition: 'background-color 0.3s ease'
+  }}
+  onMouseEnter={(e) => e.target.style.backgroundColor = '#00b844'}
+  onMouseLeave={(e) => e.target.style.backgroundColor = '#00c853'}
+>
+  Create Post
+</button>
+
     </form>
   );
 }
