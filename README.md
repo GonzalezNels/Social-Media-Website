@@ -87,6 +87,9 @@ The following **optional** features are implemented:
 - Ensuring edit, delete, comment, and upvote features worked across pages smoothly
 - Making sure styling is consistent between home, post, create, and edit pages
 
----
+## Netlify Deployment
+
+
+[Live Site](https://enchanting-crisp-35cf04.netlify.app/)
 
 
