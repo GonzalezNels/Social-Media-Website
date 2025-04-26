@@ -1,10 +1,10 @@
 # Web Development Final Project - **Nomad**
 
-Submitted by: **[Your Name Here]**
+Submitted by: **Nelson Gonzalez**
 
 This web app: **allows users to create, view, search, sort, upvote, comment on, edit, and delete travel-related posts, with a modern design and background scenery to enhance the experience.**
 
-Time spent: **X** hours spent in total
+Time spent: **8** hours spent in total
 
 ---
 
