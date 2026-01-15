@@ -1,3 +1,9 @@
+## Course Project
+Original repository provided by course instructor.
+Implementation, testing, and documentation completed by me.
+
+
+
 # Web Development Final Project - **Nomad**
 
 Submitted by: **Nelson Gonzalez**
